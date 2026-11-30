@@ -1,0 +1,3 @@
+#Preview {
+    ProfileCard(name: "Asha")
+}
